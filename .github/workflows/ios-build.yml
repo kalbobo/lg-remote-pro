@@ -2,6 +2,16 @@ name: Build iOS IPA
 
 on:
   workflow_dispatch:
+    inputs:
+      runner:
+        description: 'macOS runner label'
+        required: false
+        default: 'macos-26-intel'
+        type: choice
+        options:
+          - macos-26-intel
+          - macos-15-intel
+          - macos-latest
   push:
     branches:
       - main
@@ -19,7 +29,7 @@ permissions:
 jobs:
   build-ios:
     name: Build Unsigned iOS IPA
-    runs-on: macos-latest
+    runs-on: ${{ inputs.runner || 'macos-26-intel' }}
 
     steps:
       - name: Checkout repository
