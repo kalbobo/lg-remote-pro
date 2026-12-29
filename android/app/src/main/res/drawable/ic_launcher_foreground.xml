@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Floating OLED Glass Aperture (Proposal B, sized for 72dp adaptive safe zone) -->
+    <path android:pathData="M34.8,31.7 L73.2,31.7 C77.0,31.7 80.0,34.7 80.0,38.5 L80.0,57.7 C80.0,61.5 77.0,64.5 73.2,64.5 L34.8,64.5 C31.0,64.5 28.0,61.5 28.0,57.7 L28.0,38.5 C28.0,34.7 31.0,31.7 34.8,31.7 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startColor="#2B3E5E"
+                android:endColor="#131D30"
+                android:startX="28"
+                android:startY="31.7"
+                android:endX="38"
+                android:endY="64.5"
+                android:type="linear" />
+        </aapt:attr>
+    </path>
+    <!-- Bottom Warm Amber Horizon Glow inside OLED Screen -->
+    <path android:pathData="M34.8,31.7 L73.2,31.7 C77.0,31.7 80.0,34.7 80.0,38.5 L80.0,57.7 C80.0,61.5 77.0,64.5 73.2,64.5 L34.8,64.5 C31.0,64.5 28.0,61.5 28.0,57.7 L28.0,38.5 C28.0,34.7 31.0,31.7 34.8,31.7 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="54"
+                android:centerY="65.2"
+                android:gradientRadius="36"
+                android:type="radial">
+                <item android:offset="0.0" android:color="#B8FAD092" />
+                <item android:offset="0.55" android:color="#33E09A42" />
+                <item android:offset="1.0" android:color="#00E09A42" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Specular Glass Rim -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M34.8,31.7 L73.2,31.7 C77.0,31.7 80.0,34.7 80.0,38.5 L80.0,57.7 C80.0,61.5 77.0,64.5 73.2,64.5 L34.8,64.5 C31.0,64.5 28.0,61.5 28.0,57.7 L28.0,38.5 C28.0,34.7 31.0,31.7 34.8,31.7 Z"
+        android:strokeWidth="1.2">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="54"
+                android:startY="31.7"
+                android:endX="54"
+                android:endY="64.5"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#6BFFFFFF" />
+                <item android:offset="0.65" android:color="#299EB2CE" />
+                <item android:offset="1.0" android:color="#A6F6C57E" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Luminous Wireless Control Pulse Arc -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M36.6,75.1 Q54.0,67.0 71.4,75.1"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.6">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="36.6"
+                android:startY="72"
+                android:endX="71.4"
+                android:endY="72"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#2EE09A42" />
+                <item android:offset="0.5" android:color="#FFFBE0B4" />
+                <item android:offset="1.0" android:color="#2EE09A42" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>
